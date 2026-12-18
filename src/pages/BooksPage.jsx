@@ -45,8 +45,8 @@ export default function BooksPage() {
           Catálogo de Libros por Género
         </h1>
         <p className="text-sm text-gray-600 mt-1">
-          Filtra por género literario para ver disponibilidad y préstamos activos
-          (se muestran hasta 10 libros por género).
+          Selecciona un género literario para revisar la disponibilidad de copias
+          y los préstamos activos.
         </p>
 
         {genresStatus === 'loading' && (

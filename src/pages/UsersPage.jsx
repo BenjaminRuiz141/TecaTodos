@@ -21,8 +21,8 @@ export default function UsersPage() {
           Usuarios y Libros Prestados
         </h1>
         <p className="text-sm text-gray-600 mt-1">
-          Listado de usuarios con los libros solicitados en préstamo, incluyendo
-          título, autor, ISBN, fecha de préstamo y fecha de devolución.
+          Consulta el historial de préstamos de cada usuario, sus fechas y el
+          estado actual de cada ejemplar.
         </p>
       </div>
 

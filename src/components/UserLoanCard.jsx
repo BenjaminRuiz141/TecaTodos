@@ -29,7 +29,8 @@ export default function UserLoanCard({ user }) {
                 <th className="py-2 pr-4 font-medium">Autor</th>
                 <th className="py-2 pr-4 font-medium">ISBN</th>
                 <th className="py-2 pr-4 font-medium">Fecha préstamo</th>
-                <th className="py-2 font-medium">Fecha devolución</th>
+                <th className="py-2 pr-4 font-medium">Fecha devolución</th>
+                <th className="py-2 font-medium">Estado</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-gray-100">
@@ -41,7 +42,18 @@ export default function UserLoanCard({ user }) {
                     {loan.isbn}
                   </td>
                   <td className="py-2 pr-4 whitespace-nowrap">{loan.loanDate}</td>
-                  <td className="py-2 whitespace-nowrap">{loan.returnDate}</td>
+                  <td className="py-2 pr-4 whitespace-nowrap">{loan.returnDate}</td>
+                  <td className="py-2 whitespace-nowrap">
+                    {loan.active ? (
+                      <span className="inline-block px-2 py-0.5 text-xs rounded text-amber-800 bg-amber-50 border border-amber-200">
+                        Activo
+                      </span>
+                    ) : (
+                      <span className="inline-block px-2 py-0.5 text-xs rounded text-gray-600 bg-gray-100 border border-gray-200">
+                        Devuelto
+                      </span>
+                    )}
+                  </td>
                 </tr>
               ))}
             </tbody>

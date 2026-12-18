@@ -15,6 +15,16 @@ describe('UserLoanCard', () => {
           isbn: '978-0-307-47472-8',
           loanDate: '2026-12-01',
           returnDate: '2026-12-22',
+          active: true,
+        },
+        {
+          id: 'l-02',
+          title: 'Código limpio',
+          author: 'Robert C. Martin',
+          isbn: '978-8-441-53210-6',
+          loanDate: '2026-11-10',
+          returnDate: '2026-11-24',
+          active: false,
         },
       ],
     };
@@ -28,6 +38,8 @@ describe('UserLoanCard', () => {
     expect(screen.getByText('978-0-307-47472-8')).toBeInTheDocument();
     expect(screen.getByText('2026-12-01')).toBeInTheDocument();
     expect(screen.getByText('2026-12-22')).toBeInTheDocument();
+    expect(screen.getByText('Activo')).toBeInTheDocument();
+    expect(screen.getByText('Devuelto')).toBeInTheDocument();
   });
 
   test('muestra mensaje cuando el usuario no registra libros prestados', () => {

@@ -38,8 +38,8 @@ export default function HomePage() {
               Catálogo por Género
             </h2>
             <p className="text-sm text-gray-600 mt-1">
-              Consulta libros filtrados por género literario (máximo 10 por género),
-              copias disponibles, prestadas y usuarios asociados.
+              Explora el catálogo agrupado por género literario, revisa la
+              disponibilidad de copias y los préstamos en curso.
             </p>
             <p className="text-xs text-gray-500 mt-2">
               Géneros disponibles: {genres.length}
@@ -61,8 +61,8 @@ export default function HomePage() {
               Usuarios y Préstamos
             </h2>
             <p className="text-sm text-gray-600 mt-1">
-              Visualiza los usuarios registrados junto con el detalle de cada libro
-              solicitado en préstamo y sus fechas de préstamo y devolución.
+              Consulta los lectores registrados junto con el historial de libros
+              solicitados y sus fechas de préstamo y devolución.
             </p>
             <p className="text-xs text-gray-500 mt-2">
               Usuarios registrados: {users.length}
