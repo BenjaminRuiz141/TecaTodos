@@ -1,5 +1,5 @@
-describe('Navegación principal y acceso sin login', () => {
-  it('entra directo a la página principal sin login y navega entre rutas en escritorio y móvil', () => {
+describe('Navegación principal', () => {
+  it('carga la página principal y navega entre rutas en escritorio y móvil', () => {
     cy.viewport(1280, 720);
     cy.visit('/');
 

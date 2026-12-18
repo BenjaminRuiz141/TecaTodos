@@ -24,7 +24,7 @@ describe('HomePage', () => {
     jest.resetAllMocks();
   });
 
-  test('permite acceso directo sin login y muestra enlaces a libros y usuarios', async () => {
+  test('muestra la página principal con enlaces a libros y usuarios', async () => {
     const store = createAppStore();
 
     render(

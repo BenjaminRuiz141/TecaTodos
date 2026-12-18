@@ -2,12 +2,11 @@
 
 Aplicación web frontend desarrollada en **React (JavaScript)**. Permite visualizar los usuarios con sus libros prestados y consultar el catálogo de libros filtrado por género literario (máximo 10 libros por género), consumiendo un backend **mock** mediante **REST** y **GraphQL**.
 
-## Alcance funcional
+## Funcionalidades
 
-- **Acceso directo sin login:** el usuario ingresa directamente a la página principal (`/`).
-- **Solo lectura:** el sistema está orientado exclusivamente a listar y visualizar información (sin operaciones de creación, modificación ni eliminación).
-- **Usuarios y libros prestados (`/usuarios`):** muestra cada usuario junto con título, autor, ISBN, fecha de préstamo y fecha de devolución de los libros solicitados.
-- **Catálogo por género (`/libros`):** permite filtrar por género literario mostrando un máximo de 10 libros por género, indicando copias disponibles, copias prestadas y los usuarios que tienen copias actualmente prestadas.
+- **Consulta directa:** acceso inmediato al panel principal (`/`) para consultar catálogo y préstamos.
+- **Usuarios y préstamos (`/usuarios`):** listado de usuarios registrados con título, autor, ISBN, fechas de préstamo/devolución y estado (`Activo` o `Devuelto`).
+- **Catálogo por género (`/libros`):** filtrado por género literario (hasta 10 libros por vista), indicando copias disponibles, copias prestadas y usuarios con préstamos activos.
 
 ## Tecnologías utilizadas
 
@@ -78,11 +77,10 @@ npm run build
 ```bash
 npm run test:coverage
 ```
-Configurado con umbral mínimo global superior al 70%.
+Genera el reporte de cobertura unitaria en `coverage/`.
 
 ### 5. Ejecutar pruebas End-to-End con cobertura (Cypress)
 ```bash
 npm run test:e2e:coverage
 ```
-Levanta el servidor instrumentado con Istanbul, ejecuta todas las especificaciones en Cypress headless y genera el reporte de cobertura E2E en `coverage-e2e/` (umbral mínimo superior al 50%).
-# TecaTodos
+Levanta el servidor instrumentado con Istanbul, ejecuta las especificaciones en Cypress headless y genera el reporte de cobertura E2E en `coverage-e2e/`.

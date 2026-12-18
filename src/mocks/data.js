@@ -1,5 +1,5 @@
 export const BOOKS = [
-  // Ficción (12 libros para validar el límite máximo de 10 libros por género)
+  // Ficción (12 libros)
   {
     id: 'b-01',
     title: 'Cien años de soledad',
