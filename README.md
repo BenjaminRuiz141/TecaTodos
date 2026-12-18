@@ -85,3 +85,4 @@ Configurado con umbral mínimo global superior al 70%.
 npm run test:e2e:coverage
 ```
 Levanta el servidor instrumentado con Istanbul, ejecuta todas las especificaciones en Cypress headless y genera el reporte de cobertura E2E en `coverage-e2e/` (umbral mínimo superior al 50%).
+# TecaTodos
